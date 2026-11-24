@@ -1,6 +1,5 @@
 package Thread;
 import Transport.*;
-
 import java.util.concurrent.locks.ReentrantLock;
 
 public class PriceLockRunnable implements Runnable {
