@@ -1,0 +1,44 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Сборка проекта",
+            "type": "shell",
+            "command": "javac -encoding UTF-8 -d out src/lab7/*.java",
+            "problemMatcher": []
+        },
+        {
+            "label": "1. Запустить Клиент (Задание 1)",
+            "type": "shell",
+            "command": "java -cp out lab7.ClientApp",
+            "dependsOn": "Сборка проекта",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "2. Запустить Последовательный сервер (Задание 2)",
+            "type": "shell",
+            "command": "java -cp out lab7.SequentialServer",
+            "dependsOn": "Сборка проекта",
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "3. Запустить Параллельный сервер (Задание 3)",
+            "type": "shell",
+            "command": "java -cp out lab7.ParallelServer",
+            "dependsOn": "Сборка проекта",
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

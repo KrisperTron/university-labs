@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "1. Клиент (Задание 1)",
+            "request": "launch",
+            "mainClass": "lab7.ClientApp"
+        },
+        {
+            "type": "java",
+            "name": "2. Последовательный сервер (Задание 2)",
+            "request": "launch",
+            "mainClass": "lab7.SequentialServer"
+        },
+        {
+            "type": "java",
+            "name": "3. Параллельный сервер (Задание 3)",
+            "request": "launch",
+            "mainClass": "lab7.ParallelServer"
+        }
+    ]
+}
