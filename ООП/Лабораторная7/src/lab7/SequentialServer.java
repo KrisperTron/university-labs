@@ -7,12 +7,11 @@ import java.net.ServerSocket;
 import java.net.Socket;
 
 public class SequentialServer {
-    public static final int PORT = 8081;
+    public static final int PORT = 7777;
 
     public static void main(String[] args) {
-        System.out.println("Последовательный сервер запущен на порту " + PORT);
-        
         try (ServerSocket serverSocket = new ServerSocket(PORT)) {
+            System.out.println("Последовательный сервер запущен на порту " + PORT);
             while (!serverSocket.isClosed()) {
                 try (Socket client = serverSocket.accept()) {
                     client.setSoTimeout(5_000);

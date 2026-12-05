@@ -8,13 +8,13 @@ import java.io.ObjectOutputStream;
 import java.net.Socket;
 
 public class ClientApp {
-    private static final int PORT = 8081;
+    private static final int PORT = 7777;
 
     private final JPanel matrixGrid = new JPanel();
     private volatile Matrix matrix;
 
     public static void main(String[] args) {
-        // Java 8: лямбда-выражение и ссылка на метод
+        // Java 8: лямбда-выражение
         SwingUtilities.invokeLater(() -> new ClientApp().start());
     }
 

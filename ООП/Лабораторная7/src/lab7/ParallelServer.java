@@ -9,13 +9,13 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 public class ParallelServer {
-    public static final int PORT = 8081;
+    public static final int PORT = 7777;
 
     public static void main(String[] args) {
         ExecutorService pool = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
-        System.out.println("Параллельный сервер запущен на порту " + PORT);
 
         try (ServerSocket serverSocket = new ServerSocket(PORT)) {
+            System.out.println("Параллельный сервер запущен на порту " + PORT);
             while (!serverSocket.isClosed()) {
                 Socket client = serverSocket.accept();
                 // Java 8: лямбда-выражение для параллельной обработки запроса
